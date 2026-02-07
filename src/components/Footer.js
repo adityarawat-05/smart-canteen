@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 
 const Footer = () => {
   return (
@@ -12,9 +13,9 @@ const Footer = () => {
       <div className="container mx-auto text-center">
         <p>&copy; 2026 Smart Canteen. All rights reserved.</p>
         <div className="mt-2 space-x-4">
-          <button className="hover:underline">Privacy Policy</button>
-          <button className="hover:underline">Terms of Service</button>
-          <button className="hover:underline">Contact</button>
+          <Link to="/privacy-policy" className="hover:underline">Privacy Policy</Link>
+          <Link to="/terms-of-service" className="hover:underline">Terms of Service</Link>
+          <Link to="/contact" className="hover:underline">Contact</Link>
         </div>
       </div>
     </motion.footer>
