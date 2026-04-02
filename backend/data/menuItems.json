@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Paneer Butter Masala",
+    "description": "Soft paneer cubes in creamy tomato gravy",
+    "price": 250,
+    "category": "Main Course",
+    "available": true,
+    "image": "",
+    "createdAt": "2024-04-03T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "Biryani",
+    "description": "Fragrant basmati rice with spiced meat",
+    "price": 200,
+    "category": "Main Course",
+    "available": true,
+    "image": "",
+    "createdAt": "2024-04-03T00:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "Samosa",
+    "description": "Crispy pastry with spiced potato filling",
+    "price": 30,
+    "category": "Starters",
+    "available": true,
+    "image": "",
+    "createdAt": "2024-04-03T00:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "name": "Dal Makhani",
+    "description": "Creamy lentil curry cooked with cream and butter",
+    "price": 150,
+    "category": "Main Course",
+    "available": true,
+    "image": "",
+    "createdAt": "2024-04-03T00:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "name": "Mango Lassi",
+    "description": "Sweet yogurt drink with mango pulp",
+    "price": 60,
+    "category": "Beverages",
+    "available": true,
+    "image": "",
+    "createdAt": "2024-04-03T00:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "name": "Gulab Jamun",
+    "description": "Soft milk solids in sugar syrup",
+    "price": 80,
+    "category": "Desserts",
+    "available": true,
+    "image": "",
+    "createdAt": "2024-04-03T00:00:00.000Z"
+  }
+]

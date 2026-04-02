@@ -2,12 +2,14 @@ import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useCart } from '../context/CartContext';
+import { useAuth } from '../context/AuthContext';
 import { Button } from './ui/button';
 
 const Header = ({ onMenuClick }) => {
   const [showCart, setShowCart] = useState(false);
   const navigate = useNavigate();
   const { cart, addToCart, decreaseQuantity, removeItem, getTotalPrice, getTotalItems, proceedToCheckout } = useCart();
+  const { user, logout } = useAuth();
 
   return (
     <>
@@ -67,8 +69,41 @@ const Header = ({ onMenuClick }) => {
                 </svg>
                 <span className="font-medium">Contact</span>
               </Link>
+              <Link
+                to="/marketplace"
+                className="flex items-center space-x-1 px-3 py-2 rounded-lg hover:bg-primary-foreground/10 transition-all duration-200 group"
+              >
+                <svg className="w-4 h-4 group-hover:scale-110 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4h16v4H4z M4 10h16v10H4z" />
+                </svg>
+                <span className="font-medium">Marketplace</span>
+              </Link>
+              <Link
+                to="/orders"
+                className="flex items-center space-x-1 px-3 py-2 rounded-lg hover:bg-primary-foreground/10 transition-all duration-200 group"
+              >
+                <svg className="w-4 h-4 group-hover:scale-110 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4h16v4H4z M4 10h16v10H4z" />
+                </svg>
+                <span className="font-medium">Orders</span>
+              </Link>
             </nav>
-            
+
+            <div className="hidden md:flex items-center space-x-3">
+              {user ? (
+                <>
+                  <span className="text-sm font-medium">Welcome, {user.name}</span>
+                  <Button variant="outline" size="sm" onClick={() => logout()}>
+                    Logout
+                  </Button>
+                </>
+              ) : (
+                <Link to="/login" className="text-sm font-medium hover:text-primary-foreground">
+                  Login
+                </Link>
+              )}
+            </div>
+
             <motion.div
               className="relative cursor-pointer p-3 rounded-xl hover:bg-primary-foreground/20 transition-all duration-200 group"
               whileHover={{ scale: 1.05 }}

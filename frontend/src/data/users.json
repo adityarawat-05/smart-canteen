@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "name": "Alice Student",
+    "email": "alice@student.com",
+    "password": "student123",
+    "type": "student"
+  },
+  {
+    "id": "2",
+    "name": "Bob Admin",
+    "email": "bob@admin.com",
+    "password": "admin123",
+    "type": "admin"
+  }
+]

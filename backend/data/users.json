@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Admin User",
+    "email": "admin@smartcanteen.com",
+    "password": "$2a$10$9se1Jr9jc7Y3YPJ4wMy5Ee/1tR4lpLVvACJ3gg8P3CglGZ33MbSpO",
+    "role": "admin",
+    "createdAt": "2026-04-02T20:07:21.050Z"
+  },
+  {
+    "id": 2,
+    "name": "Test Student",
+    "email": "test@student.com",
+    "password": "$2a$10$qck9KYDHl7Bxik/.TKA1HeG.8ubSwTyyI4xySEQQ00BBpOihcp3GC",
+    "role": "user",
+    "createdAt": "2026-04-02T20:07:21.136Z"
+  },
+  {
+    "id": 3,
+    "name": "Test",
+    "email": "test@test.com",
+    "password": "$2a$10$WHAq.AFvIjBJGe2X0gpn4O9CZDiL2Nt/O4xH6EtnmszN5/pGwDI36",
+    "role": "user",
+    "createdAt": "2026-04-02T20:11:26.662Z"
+  },
+  {
+    "id": 4,
+    "name": "admin@test.com",
+    "email": "admin@test.com",
+    "password": "$2a$10$Ag5huuIN6k5eXB/sykgDq.W0GvRsv9NxrKPEBK20y6elsWiydxZai",
+    "role": "admin",
+    "createdAt": "2026-04-02T20:14:22.166Z"
+  }
+]
